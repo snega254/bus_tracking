@@ -1,0 +1,484 @@
+[
+    {
+        "RouteNo": 1,
+        "Stops": [
+            {
+                "SlNo": 1,
+                "BusStop": "Oricheri",
+                "Depature": "7.55",
+                "Arrival": "5.45"
+            },
+            {
+                "SlNo": 2,
+                "BusStop": "Thalavaipettai",
+                "Depature": "8.10",
+                "Arrival": "5.40"
+            },
+            {
+                "SlNo": 3,
+                "BusStop": "Jambai",
+                "Depature": "8.12",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 4,
+                "BusStop": "Anthiyur pirivu bhavani",
+                "Depature": "8.15",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 5,
+                "BusStop": "Kongampalayam",
+                "Depature": "8.17",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 6,
+                "BusStop": "kaniravutharkulam",
+                "Depature": "8.20",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 7,
+                "BusStop": "Ondikaranpalayam",
+                "Depature": "8.22",
+                "Arrival": "4.40"
+            }
+        ]
+    },
+    {
+        "RouteNo": 2,
+        "Stops": [
+            {
+                "SlNo": 8,
+                "BusStop": "V.O.C.Park",
+                "Depature": "8.25",
+                "Arrival": "5.10"
+            },
+            {
+                "SlNo": 9,
+                "BusStop": "Thirunagar Colony",
+                "Depature": "8.32",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 10,
+                "BusStop": "Karungal Palayam",
+                "Depature": "8.35",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 11,
+                "BusStop": "Bus Stand (Erode)",
+                "Depature": "8.40",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 12,
+                "BusStop": "Chinna Market",
+                "Depature": "8.45",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 13,
+                "BusStop": "Teachers Colony (Erode)",
+                "Depature": "8.50",
+                "Arrival": "4.50"
+            }
+        ]
+    },
+    {
+        "RouteNo": 3,
+        "Stops": [
+            {
+                "SlNo": 14,
+                "BusStop": "Pappam Palayam Pirivu",
+                "Depature": "8.10",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 15,
+                "BusStop": "Odapalli",
+                "Depature": "8.13",
+                "Arrival": "5.42"
+            },
+            {
+                "SlNo": 16,
+                "BusStop": "Paper Mill",
+                "Depature": "8.18",
+                "Arrival": "5.37"
+            },
+            {
+                "SlNo": 17,
+                "BusStop": "Kongu Tirupathy",
+                "Depature": "8.25",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 18,
+                "BusStop": "Taj Nagar",
+                "Depature": "8.27",
+                "Arrival": "5.32"
+            },
+            {
+                "SlNo": 19,
+                "BusStop": "Teachers Colony(Alampalayam)",
+                "Depature": "8.30",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 20,
+                "BusStop": "Kongu mandapam(Pallipalayam)",
+                "Depature": "8.32",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 21,
+                "BusStop": "Sathya Weighbridge",
+                "Depature": "8.35",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 4,
+        "Stops": [
+            {
+                "SlNo": 22,
+                "BusStop": "CD Mill",
+                "Depature": "8.10",
+                "Arrival": "5.32"
+            },
+            {
+                "SlNo": 23,
+                "BusStop": "Ashokapuram (Erode)",
+                "Depature": "8.12",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 24,
+                "BusStop": "Lakshmi Theatre",
+                "Depature": "8.15",
+                "Arrival": "5.28"
+            },
+            {
+                "SlNo": 25,
+                "BusStop": "B.P.Agraharam",
+                "Depature": "8.18",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 26,
+                "BusStop": "R.N.Pudhur",
+                "Depature": "8.20",
+                "Arrival": "5.16"
+            },
+            {
+                "SlNo": 27,
+                "BusStop": "Rajiv Nagar",
+                "Depature": "8.22",
+                "Arrival": "5.14"
+            },
+            {
+                "SlNo": 28,
+                "BusStop": "Perumal malai",
+                "Depature": "8.24",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 29,
+                "BusStop": "Srinivasa nagar",
+                "Depature": "8.27",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 5,
+        "Stops": [
+            {
+                "SlNo": 30,
+                "BusStop": "Gandhi Silai",
+                "Depature": "8.32",
+                "Arrival": "5.22"
+            },
+            {
+                "SlNo": 31,
+                "BusStop": "Krishna Theatre",
+                "Depature": "8.35",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 32,
+                "BusStop": "P.S Park",
+                "Depature": "8.40",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 33,
+                "BusStop": "Sathyamoorthi hospital",
+                "Depature": "8.43",
+                "Arrival": "5.05"
+            }
+        ]
+    },
+    {
+        "RouteNo": 6,
+        "Stops": [
+            {
+                "SlNo": 34,
+                "BusStop": "Kaikatti Valasu",
+                "Depature": "8.35",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 35,
+                "BusStop": "Vettukattu Valasu",
+                "Depature": "8.37",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 36,
+                "BusStop": "Sampath Nagar",
+                "Depature": "8.40",
+                "Arrival": "5.05"
+            }
+        ]
+    },
+    {
+        "RouteNo": 7,
+        "Stops": [
+            {
+                "SlNo": 37,
+                "BusStop": "Surampatti Nall Road",
+                "Depature": "8.32",
+                "Arrival": "5.17"
+            },
+            {
+                "SlNo": 38,
+                "BusStop": "Dinamalar Office(old)",
+                "Depature": "8.35",
+                "Arrival": "5.10"
+            },
+            {
+                "SlNo": 39,
+                "BusStop": "Surampatti",
+                "Depature": "8.40",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 40,
+                "BusStop": "Kumalan kuttai",
+                "Depature": "8.42",
+                "Arrival": "4.50"
+            },
+            {
+                "SlNo": 41,
+                "BusStop": "Selvam Nagar (Hyundai Showroom)",
+                "Depature": "8.45",
+                "Arrival": "4.47"
+            },
+            {
+                "SlNo": 42,
+                "BusStop": "Sengodampallam(sakthi nagar)",
+                "Depature": "8.47",
+                "Arrival": "4.45"
+            },
+            {
+                "SlNo": 43,
+                "BusStop": "Muthior illam (Thindal)",
+                "Depature": "8.50",
+                "Arrival": "4.43"
+            },
+            {
+                "SlNo": 44,
+                "BusStop": "Thindal",
+                "Depature": "8.52",
+                "Arrival": "4.42"
+            },
+            {
+                "SlNo": 45,
+                "BusStop": "Thindal Medu",
+                "Depature": "8.53",
+                "Arrival": "4.41"
+            }
+        ]
+    },
+    {
+        "RouteNo": 8,
+        "Stops": [
+            {
+                "SlNo": 46,
+                "BusStop": "Solangapalayam",
+                "Depature": "8.05",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 47,
+                "BusStop": "Ganapathipalayam Nall road",
+                "Depature": "8.15",
+                "Arrival": "5.40"
+            },
+            {
+                "SlNo": 48,
+                "BusStop": "Panjalingapuram",
+                "Depature": "8.20",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 49,
+                "BusStop": "Savadipalayam(karur road)",
+                "Depature": "8.22",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 50,
+                "BusStop": "Rto Office(Erode East)",
+                "Depature": "8.27",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 51,
+                "BusStop": "Kokkarayan Pettai Pirivu",
+                "Depature": "8.30",
+                "Arrival": "5.07"
+            },
+            {
+                "SlNo": 52,
+                "BusStop": "Transport Nagar(Solar)",
+                "Depature": "8.32",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 53,
+                "BusStop": "Mollagoundanpalayam",
+                "Depature": "8.37",
+                "Arrival": "4.55"
+            },
+            {
+                "SlNo": 54,
+                "BusStop": "ByPass(Ashram School)",
+                "Depature": "8.45",
+                "Arrival": "4.50"
+            }
+        ]
+    },
+    {
+        "RouteNo": 9,
+        "Stops": [
+            {
+                "SlNo": 55,
+                "BusStop": "Kaspa Pettai",
+                "Depature": "8.15",
+                "Arrival": "5.27"
+            },
+            {
+                "SlNo": 56,
+                "BusStop": "Mullam Parappu",
+                "Depature": "8.20",
+                "Arrival": "5.22"
+            },
+            {
+                "SlNo": 57,
+                "BusStop": "Ragupathinaikan Palayam",
+                "Depature": "8.25",
+                "Arrival": "5.17"
+            },
+            {
+                "SlNo": 58,
+                "BusStop": "Vaikkal Medu (Arr Mahal)",
+                "Depature": "8.30",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 59,
+                "BusStop": "Jaycees School",
+                "Depature": "8.32",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 10,
+        "Stops": [
+            {
+                "SlNo": 60,
+                "BusStop": "Sathyamangalam",
+                "Depature": "7.15",
+                "Arrival": "6.15"
+            },
+            {
+                "SlNo": 61,
+                "BusStop": "Arasur",
+                "Depature": "7.20",
+                "Arrival": "6.00"
+            },
+            {
+                "SlNo": 62,
+                "BusStop": "Kasipalayam (Sathy)",
+                "Depature": "7.25",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 63,
+                "BusStop": "Bodi Chinnapalayam Pirivu",
+                "Depature": "7.30",
+                "Arrival": "5.45"
+            },
+            {
+                "SlNo": 64,
+                "BusStop": "Gobi Arts College",
+                "Depature": "7.50",
+                "Arrival": "5.40"
+            },
+            {
+                "SlNo": 65,
+                "BusStop": "Kullampalayam Pirivu",
+                "Depature": "8.00",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 66,
+                "BusStop": "Polavakalipalayam",
+                "Depature": "8.02",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 67,
+                "BusStop": "Palapalayam Pirivu (Gobi)",
+                "Depature": "8.04",
+                "Arrival": "5.17"
+            },
+            {
+                "SlNo": 68,
+                "BusStop": "Kovilpalayam Pirivu (Gobi)",
+                "Depature": "8.06",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 69,
+                "BusStop": "Aiyampalayam Pirivu (Gobi)",
+                "Depature": "8.10",
+                "Arrival": "5.10"
+            },
+            {
+                "SlNo": 70,
+                "BusStop": "Sugar Market",
+                "Depature": "8.12",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 71,
+                "BusStop": "Manipuram",
+                "Depature": "8.20",
+                "Arrival": "4.50"
+            },
+            {
+                "SlNo": 72,
+                "BusStop": "Kanjikovil",
+                "Depature": "8.35",
+                "Arrival": "4.45"
+            }
+        ]
+    }
+]

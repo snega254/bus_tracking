@@ -1,0 +1,676 @@
+[
+    {
+        "RouteNo": 21,
+        "Stops": [
+            {
+                "SlNo": 169,
+                "BusStop": "Moolanur",
+                "Depature": "7.15",
+                "Arrival": "6.20"
+            },
+            {
+                "SlNo": 170,
+                "BusStop": "Thalakarai Pirivu",
+                "Depature": "7.20",
+                "Arrival": "6.17"
+            },
+            {
+                "SlNo": 171,
+                "BusStop": "Nall road (Pudhupai)",
+                "Depature": "7.25",
+                "Arrival": "6.15"
+            },
+            {
+                "SlNo": 172,
+                "BusStop": "Pudhupai",
+                "Depature": "7.28",
+                "Arrival": "6.10"
+            },
+            {
+                "SlNo": 173,
+                "BusStop": "Nachi Palayam (Vellakovil)",
+                "Depature": "7.30",
+                "Arrival": "6.00"
+            },
+            {
+                "SlNo": 174,
+                "BusStop": "Vellakovil Bus Stand",
+                "Depature": "7.35",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 175,
+                "BusStop": "Vadugapatti",
+                "Depature": "8.25",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 22,
+        "Stops": [
+            {
+                "SlNo": 176,
+                "BusStop": "Annor Amman Kovil",
+                "Depature": "7.50",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 177,
+                "BusStop": "Unjamaram",
+                "Depature": "7.55",
+                "Arrival": "5.45"
+            },
+            {
+                "SlNo": 178,
+                "BusStop": "Palayakottai Pudhur",
+                "Depature": "7.53",
+                "Arrival": "5.42"
+            },
+            {
+                "SlNo": 179,
+                "BusStop": "Nathakadaiyur",
+                "Depature": "8.00",
+                "Arrival": "5.27"
+            },
+            {
+                "SlNo": 180,
+                "BusStop": "Kumarapalayam (Vadapalani)",
+                "Depature": "8.05",
+                "Arrival": "5.22"
+            },
+            {
+                "SlNo": 181,
+                "BusStop": "Vadapalani",
+                "Depature": "8.07",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 182,
+                "BusStop": "Silangattu Pudur (Arachalur)",
+                "Depature": "8.15",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 183,
+                "BusStop": "Kudimiyam Palayam",
+                "Depature": "8.25",
+                "Arrival": "5.03"
+            },
+            {
+                "SlNo": 184,
+                "BusStop": "Anumanpalli",
+                "Depature": "8.28",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 185,
+                "BusStop": "K.K.Valasu(Vellode)",
+                "Depature": "8.37",
+                "Arrival": "4.50"
+            },
+            {
+                "SlNo": 186,
+                "BusStop": "Perundurai R.S",
+                "Depature": "8.40",
+                "Arrival": "4.45"
+            },
+            {
+                "SlNo": 187,
+                "BusStop": "PungamPadi",
+                "Depature": "8.45",
+                "Arrival": "4.40"
+            },
+            {
+                "SlNo": 188,
+                "BusStop": "Mettukadai(KASC)",
+                "Depature": "8.50",
+                "Arrival": "4.35"
+            }
+        ]
+    },
+    {
+        "RouteNo": 23,
+        "Stops": [
+            {
+                "SlNo": 189,
+                "BusStop": "Soolai(Chennimalai)",
+                "Depature": "7.55",
+                "Arrival": "5.40"
+            },
+            {
+                "SlNo": 190,
+                "BusStop": "Ammapalayam",
+                "Depature": "8.00",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 191,
+                "BusStop": "Chennimalai Bus Stand",
+                "Depature": "8.10",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 192,
+                "BusStop": "Vandi Pettai",
+                "Depature": "8.15",
+                "Arrival": "5.29"
+            },
+            {
+                "SlNo": 193,
+                "BusStop": "Kumarapuri",
+                "Depature": "8.25",
+                "Arrival": "5.28"
+            },
+            {
+                "SlNo": 194,
+                "BusStop": "Muthiyan Kovil",
+                "Depature": "8.27",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 195,
+                "BusStop": "Myladi",
+                "Depature": "8.28",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 196,
+                "BusStop": "Thanner Pandhal(Vellode)",
+                "Depature": "8.30",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 197,
+                "BusStop": "Vellode",
+                "Depature": "8.35",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 198,
+                "BusStop": "V.Mettupalayam(Vellode)",
+                "Depature": "8.40",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 199,
+                "BusStop": "Kavundachipalayam",
+                "Depature": "8.35",
+                "Arrival": "4.55"
+            },
+            {
+                "SlNo": 200,
+                "BusStop": "Kuppagoudanpalayam",
+                "Depature": "8.38",
+                "Arrival": "4.52"
+            },
+            {
+                "SlNo": 201,
+                "BusStop": "Erode Arts College",
+                "Depature": "8.43",
+                "Arrival": "4.48"
+            },
+            {
+                "SlNo": 202,
+                "BusStop": "Therkku Pallam(Ring Road)",
+                "Depature": "8.46",
+                "Arrival": "4.45"
+            }
+        ]
+    },
+    {
+        "RouteNo": 24,
+        "Stops": [
+            {
+                "SlNo": 203,
+                "BusStop": "Dharapuram",
+                "Depature": "7.10",
+                "Arrival": "6.25"
+            },
+            {
+                "SlNo": 204,
+                "BusStop": "I T I Corner",
+                "Depature": "7.15",
+                "Arrival": "6.15"
+            },
+            {
+                "SlNo": 205,
+                "BusStop": "Kangeyam Pirivu",
+                "Depature": "7.20",
+                "Arrival": "6.10"
+            },
+            {
+                "SlNo": 206,
+                "BusStop": "Kuttaikattu Pirivu",
+                "Depature": "7.23",
+                "Arrival": "6.07"
+            },
+            {
+                "SlNo": 207,
+                "BusStop": "Ichipatti",
+                "Depature": "7.25",
+                "Arrival": "6.05"
+            },
+            {
+                "SlNo": 208,
+                "BusStop": "Kundadam Pirivu",
+                "Depature": "7.30",
+                "Arrival": "6.00"
+            },
+            {
+                "SlNo": 209,
+                "BusStop": "Uthiyur",
+                "Depature": "7.35",
+                "Arrival": "5.55"
+            },
+            {
+                "SlNo": 210,
+                "BusStop": "Kullampalayam (Uthiyur)",
+                "Depature": "7.37",
+                "Arrival": "5.53"
+            },
+            {
+                "SlNo": 211,
+                "BusStop": "Vattamalai",
+                "Depature": "7.43",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 212,
+                "BusStop": "Thundu Kadu",
+                "Depature": "7.45",
+                "Arrival": "5.45"
+            },
+            {
+                "SlNo": 213,
+                "BusStop": "Kangeyam RTO office",
+                "Depature": "7.47",
+                "Arrival": "5.40"
+            },
+            {
+                "SlNo": 214,
+                "BusStop": "Gopal School",
+                "Depature": "7.50",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 215,
+                "BusStop": "Kangeyam Police Station",
+                "Depature": "7.55",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 216,
+                "BusStop": "Kangeyam Bus Stand",
+                "Depature": "8.00",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 217,
+                "BusStop": "Neikaranpalayam",
+                "Depature": "8.05",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 218,
+                "BusStop": "Nall Road (Kangeyam)",
+                "Depature": "8.10",
+                "Arrival": "5.15"
+            }
+        ]
+    },
+    {
+        "RouteNo": 25,
+        "Stops": [
+            {
+                "SlNo": 219,
+                "BusStop": "Koduvai",
+                "Depature": "7.35",
+                "Arrival": "6.05"
+            },
+            {
+                "SlNo": 220,
+                "BusStop": "Avinasipalayam",
+                "Depature": "7.38",
+                "Arrival": "6.00"
+            },
+            {
+                "SlNo": 221,
+                "BusStop": "Karunaipalayam",
+                "Depature": "7.45",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 222,
+                "BusStop": "Kadayur",
+                "Depature": "7.50",
+                "Arrival": "5.42"
+            },
+            {
+                "SlNo": 223,
+                "BusStop": "Savadi(Kangeyam Nall Road)",
+                "Depature": "8.15",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 224,
+                "BusStop": "VaikalPudhur",
+                "Depature": "8.30",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 26,
+        "Stops": [
+            {
+                "SlNo": 225,
+                "BusStop": "Konganapuram Pirivu",
+                "Depature": "7.45",
+                "Arrival": "6.35"
+            },
+            {
+                "SlNo": 226,
+                "BusStop": "Sankari (New Bus Stand)",
+                "Depature": "7.50",
+                "Arrival": "6.30"
+            },
+            {
+                "SlNo": 227,
+                "BusStop": "Sanniyasipatti Gate",
+                "Depature": "8.05",
+                "Arrival": "6.05"
+            },
+            {
+                "SlNo": 228,
+                "BusStop": "Veppadai",
+                "Depature": "8.15",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 229,
+                "BusStop": "Vediyarasam Palayam",
+                "Depature": "8.20",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 230,
+                "BusStop": "Otta Methai (Pallipalayam)",
+                "Depature": "8.30",
+                "Arrival": "5.20"
+            }
+        ]
+    },
+    {
+        "RouteNo": 27,
+        "Stops": [
+            {
+                "SlNo": 231,
+                "BusStop": "Mankaradu(Elumathur)",
+                "Depature": "7.53",
+                "Arrival": "5.53"
+            },
+            {
+                "SlNo": 232,
+                "BusStop": "Elumathur",
+                "Depature": "7.55",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 233,
+                "BusStop": "Mettupalayam(Elumathur)",
+                "Depature": "7.57",
+                "Arrival": "5.47"
+            },
+            {
+                "SlNo": 234,
+                "BusStop": "Vaikalmedu(Modakurichi)",
+                "Depature": "8.00",
+                "Arrival": "5.44"
+            },
+            {
+                "SlNo": 235,
+                "BusStop": "P.Velampalayam(Modakurichi)",
+                "Depature": "8.03",
+                "Arrival": "5.41"
+            },
+            {
+                "SlNo": 236,
+                "BusStop": "Modakurichi",
+                "Depature": "8.07",
+                "Arrival": "5.38"
+            },
+            {
+                "SlNo": 237,
+                "BusStop": "Thaneer Pandhal(Modakurichi)",
+                "Depature": "8.10",
+                "Arrival": "5.33"
+            },
+            {
+                "SlNo": 238,
+                "BusStop": "Nanjai Uthukuli",
+                "Depature": "8.15",
+                "Arrival": "5.30"
+            },
+            {
+                "SlNo": 239,
+                "BusStop": "Chinniyampalayam",
+                "Depature": "8.20",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 240,
+                "BusStop": "Lakkapuram",
+                "Depature": "8.25",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 241,
+                "BusStop": "Sanar Medu (Lakkapuram)",
+                "Depature": "8.27",
+                "Arrival": "5.17"
+            },
+            {
+                "SlNo": 242,
+                "BusStop": "Solar",
+                "Depature": "8.30",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 243,
+                "BusStop": "Garmal School",
+                "Depature": "8.32",
+                "Arrival": "5.13"
+            },
+            {
+                "SlNo": 244,
+                "BusStop": "Indira Nagar",
+                "Depature": "8.35",
+                "Arrival": "5.10"
+            }
+        ]
+    },
+    {
+        "RouteNo": 28,
+        "Stops": [
+            {
+                "SlNo": 245,
+                "BusStop": "Pasuvapatti Pirivu",
+                "Depature": "7.40",
+                "Arrival": "5.50"
+            },
+            {
+                "SlNo": 246,
+                "BusStop": "Veppili Pirivu",
+                "Depature": "7.45",
+                "Arrival": "5.49"
+            },
+            {
+                "SlNo": 247,
+                "BusStop": "Nallapali",
+                "Depature": "7.50",
+                "Arrival": "5.48"
+            },
+            {
+                "SlNo": 248,
+                "BusStop": "Veppili",
+                "Depature": "7.55",
+                "Arrival": "5.45"
+            },
+            {
+                "SlNo": 249,
+                "BusStop": "Thoppupalayam",
+                "Depature": "8.10",
+                "Arrival": "5.38"
+            },
+            {
+                "SlNo": 250,
+                "BusStop": "Pallakattupudhur",
+                "Depature": "8.15",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 251,
+                "BusStop": "Pidariyur",
+                "Depature": "8.20",
+                "Arrival": "5.27"
+            },
+            {
+                "SlNo": 252,
+                "BusStop": "Ingur",
+                "Depature": "8.30",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 253,
+                "BusStop": "Ellamedu (Ingur)",
+                "Depature": "8.35",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 254,
+                "BusStop": "Thoppupalayam(KEC)",
+                "Depature": "8.45",
+                "Arrival": "4.50"
+            }
+        ]
+    },
+    {
+        "RouteNo": 29,
+        "Stops": [
+            {
+                "SlNo": 255,
+                "BusStop": "Bharathi Theatre",
+                "Depature": "8.20",
+                "Arrival": "5.35"
+            },
+            {
+                "SlNo": 256,
+                "BusStop": "Soolai",
+                "Depature": "8.25",
+                "Arrival": "5.25"
+            },
+            {
+                "SlNo": 257,
+                "BusStop": "Thanneer Pandhal Palayam (Chithode)",
+                "Depature": "8.30",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 258,
+                "BusStop": "Mamarathu Palayam",
+                "Depature": "8.35",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 259,
+                "BusStop": "Gangapuram",
+                "Depature": "8.45",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 260,
+                "BusStop": "Attayampalayam",
+                "Depature": "8.47",
+                "Arrival": "4.57"
+            },
+            {
+                "SlNo": 261,
+                "BusStop": "Chempam Palayam (Nasiyanor)",
+                "Depature": "8.53",
+                "Arrival": "4.52"
+            },
+            {
+                "SlNo": 262,
+                "BusStop": "Villarasam Patti Nall Road",
+                "Depature": "8.55",
+                "Arrival": "4.50"
+            }
+        ]
+    },
+    {
+        "RouteNo": 30,
+        "Stops": [
+            {
+                "SlNo": 263,
+                "BusStop": "Rangampalayam",
+                "Depature": "8.25",
+                "Arrival": "5.32"
+            },
+            {
+                "SlNo": 264,
+                "BusStop": "K.K.Nagar",
+                "Depature": "8.27",
+                "Arrival": "5.28"
+            },
+            {
+                "SlNo": 265,
+                "BusStop": "Kasipalayam (Housing Unit)",
+                "Depature": "8.30",
+                "Arrival": "5.20"
+            },
+            {
+                "SlNo": 266,
+                "BusStop": "Diesel Shed (Erode)",
+                "Depature": "8.33",
+                "Arrival": "5.15"
+            },
+            {
+                "SlNo": 267,
+                "BusStop": "Kalaimadu Silai (RS)",
+                "Depature": "8.35",
+                "Arrival": "5.12"
+            },
+            {
+                "SlNo": 268,
+                "BusStop": "Fire service",
+                "Depature": "8.38",
+                "Arrival": "5.10"
+            },
+            {
+                "SlNo": 269,
+                "BusStop": "Periyar Nagar Arch",
+                "Depature": "8.40",
+                "Arrival": "5.05"
+            },
+            {
+                "SlNo": 270,
+                "BusStop": "Palamudir Nilayam",
+                "Depature": "8.42",
+                "Arrival": "5.00"
+            },
+            {
+                "SlNo": 271,
+                "BusStop": "G.H (Erode)",
+                "Depature": "8.45",
+                "Arrival": "4.57"
+            },
+            {
+                "SlNo": 272,
+                "BusStop": "Palayapalayam",
+                "Depature": "8.50",
+                "Arrival": "4.50"
+            }
+        ]
+    }
+]
