@@ -3,31 +3,57 @@ import { Bus, Clock, AlertTriangle, CheckCircle, MoreHorizontal, Users } from 'l
 import CONFIG from '../../config';
 
 const AdminDashboard = () => {
+    const [loading, setLoading] = useState(true);
+    const [error, setError] = useState(null);
     const [stats, setStats] = useState({ total: 0, active: 0, stopped: 0, delayed: 0, studentCount: 0 });
     const [recentRoutes, setRecentRoutes] = useState([]);
 
     useEffect(() => {
-        // Fetch Routes
-        fetch(`${CONFIG.API_BASE_URL}/api/routes`)
-            .then(res => res.json())
-            .then(data => {
-                const total = data.length;
+        const fetchDashboardData = async () => {
+            try {
+                // Fetch Routes
+                const routesRes = await fetch(`${CONFIG.API_BASE_URL}/api/routes`);
+                if (!routesRes.ok) throw new Error(`HTTP error! status: ${routesRes.status}`);
+                const routesData = await routesRes.json();
+
+                const total = routesData.length;
                 const active = Math.floor(total * 0.8);
                 const stopped = total - active;
 
-                setRecentRoutes(data.slice(0, 5));
+                setRecentRoutes(routesData.slice(0, 5));
                 setStats(prev => ({ ...prev, total, active, stopped }));
-            })
-            .catch(err => console.error('Failed to fetch routes:', err));
 
-        // Fetch Student Count
-        fetch(`${CONFIG.API_BASE_URL}/api/students/count`)
-            .then(res => res.json())
-            .then(data => {
-                setStats(prev => ({ ...prev, studentCount: data.count }));
-            })
-            .catch(err => console.error('Failed to fetch student count:', err));
+                // Fetch Student Count
+                const studentsRes = await fetch(`${CONFIG.API_BASE_URL}/api/students/count`);
+                if (!studentsRes.ok) throw new Error(`HTTP error! status: ${studentsRes.status}`);
+                const studentsData = await studentsRes.json();
+                setStats(prev => ({ ...prev, studentCount: studentsData.count }));
+
+            } catch (err) {
+                console.error('Error fetching dashboard data:', err);
+                setError(err.message || 'Failed to fetch dashboard data');
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        fetchDashboardData();
     }, []);
+
+    if (loading) {
+        return <div className="p-8 text-center text-gray-500">Loading dashboard...</div>;
+    }
+
+    if (error) {
+        return (
+            <div className="p-8">
+                <div className="errorContainer bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative" role="alert">
+                    <strong className="font-bold">Error!</strong>
+                    <span className="block sm:inline"> {error}</span>
+                </div>
+            </div>
+        );
+    }
 
     return (
         <div className="p-8">
@@ -74,6 +100,7 @@ const AdminDashboard = () => {
                                     <th className="pb-3 font-medium">Route No.</th>
                                     <th className="pb-3 font-medium">Driver (Assigned)</th>
                                     <th className="pb-3 font-medium">Status</th>
+                                    <th className="pb-3 font-medium">Stops</th>
                                     <th className="pb-3 font-medium">Action</th>
                                 </tr>
                             </thead>
@@ -83,8 +110,8 @@ const AdminDashboard = () => {
                                         key={route._id}
                                         bus={`Route ${route.RouteNo} `}
                                         driver={`Driver ${route.RouteNo} `} // Mock driver name
-                                        route={`Campus Route ${route.RouteNo} `}
                                         status="Active"
+                                        stops={route.Stops?.length || 0}
                                     />
                                 ))}
                             </tbody>
@@ -160,7 +187,7 @@ const BusPill = ({ busNo, status, left, color = 'green' }) => {
     );
 };
 
-const TableRow = ({ bus, driver, status }) => {
+const TableRow = ({ bus, driver, status, stops }) => {
     const isStopped = status === 'Stopped';
     return (
         <tr className="border-b border-gray-50 last:border-0 hover:bg-gray-50 transition-colors">
@@ -171,6 +198,7 @@ const TableRow = ({ bus, driver, status }) => {
                     {status}
                 </span>
             </td>
+            <td className="py-4 text-center">{stops}</td>
             <td className="py-4">
                 <button className="text-primary hover:text-blue-700 text-sm font-medium">View/Edit</button>
             </td>
